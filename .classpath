@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+    <!-- 1. Tells VS Code where your Java source files are -->
+    <classpathentry kind="src" path="src"/>
+    
+    <!-- 2. This is the key: it loads ALL .jar files from your lib folder -->
+    <!-- This includes both the MySQL driver and all the JavaFX libraries -->
+    <classpathentry kind="lib" path="lib" including="**/*.jar"/>
+    
+    <!-- 3. Tells VS Code where to put the compiled .class files -->
+    <classpathentry kind="output" path="bin"/>
+</classpath>

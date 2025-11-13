@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run JavaFX GUI (MainApp)",
+            "request": "launch",
+            "mainClass": "com.ipl.auction.gui.MainApp",
+            "projectName": "IPLAuctionSystemOOP",
+            "vmArgs": [
+                "--module-path",
+                "lib",
+                "--add-modules",
+                "javafx.controls,javafx.fxml",
+                "--enable-native-access=javafx.graphics"
+            ]
+        },
+        {
+            "type": "java",
+            "name": "Run Console App (AuctionApp)",
+            "request": "launch",
+            "mainClass": "com.ipl.auction.AuctionApp",
+            "projectName": "IPLAuctionSystemOOP"
+        }
+    ]
+}
